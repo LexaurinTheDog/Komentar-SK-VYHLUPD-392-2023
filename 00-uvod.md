@@ -29,7 +29,7 @@ Z povahy vykonávacieho predpisu vyplývajú medze, ktoré treba rešpektovať p
 - vyhláška **neupravuje** proces obstarávania, prerokovania a schvaľovania dokumentácie ani lehoty a príslušnosť; tie vyplývajú zo zákona,
 - pojmové vymedzenia v § 2 platia „na účely tejto vyhlášky“; ak zákon niektorý pojem vymedzuje sám, má prednosť zákonné vymedzenie a vyhláška ho môže len spresniť.
 
-Na splnomocnenie podľa § 39 ods. 1 písm. b) zákona nadväzuje aj normotvorná právomoc hlavného mesta Slovenskej republiky Bratislavy a mesta Košice ustanoviť všeobecne záväzným nariadením osobitné podmienky priestorového usporiadania a funkčného využívania na svojom území. Vyhláška pre tieto dve mestá obsahuje osobitné pravidlá pre metropolitný územný plán – väčšiu podrobnosť mierky (§ 13 ods. 3) a dva ďalšie voliteľné regulatívy (§ 16 ods. 4).
+Osobitné postavenie majú vo vyhláške hlavné mesto Slovenskej republiky Bratislava a mesto Košice: pre ich metropolitný územný plán vyhláška pripúšťa väčšiu podrobnosť mierky (§ 13 ods. 3) a dva ďalšie voliteľné regulatívy (§ 16 ods. 4).
 
 ## Systematika vyhlášky
 
